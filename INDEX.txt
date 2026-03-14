@@ -1,0 +1,91 @@
+EXPO HOME IMPROVEMENT - EVENTS & STAFFING MANAGEMENT SYSTEM
+============================================================
+
+MAIN DELIVERABLE
+================
+File: events-staffing.html
+Size: 176 KB
+Type: Single self-contained HTML application
+Location: /sessions/great-pensive-ride/mnt/outputs/ExpoLeadSystem/
+
+This is the complete, production-ready application. Simply open in a web browser.
+
+
+FEATURES INCLUDED
+=================
+1. Events Calendar - Browse all 59 events with filters and views
+2. Event Sign-Up - Staff members can register for events
+3. Coverage & Gaps - View staffing analysis and gaps
+4. Shift Assignments - Admin tool for creating shift assignments (PIN: 2563)
+5. Company Calendar - Full monthly view of all events
+
+
+KEY SPECIFICATIONS
+==================
+Admin PIN: 2563
+Google Apps Script URL: https://script.google.com/macros/s/AKfycbwZ4DBct3UKwdpLTzlKK6FT9pqSlLZfIn8wPCOamRaXmJ5V8dpNh1W7xSZZLUT9DboEBA/exec
+Lauren Contact: 864-404-6735 / lkingsley@conversionosiq.com
+
+
+EMBEDDED DATA
+=============
+- White company logo (base64 encoded)
+- 59 home improvement expo events with:
+  * Market (NTX, HTX, CTX, STX, ETX, College Station)
+  * Realistic 2026 dates
+  * Venue information
+  * Staffing requirements
+  * Shift times
+
+
+NO ADDITIONAL FILES NEEDED
+==========================
+The HTML file is completely self-contained with:
+- All CSS inline (800+ lines)
+- All JavaScript inline (2000+ lines)
+- Logo embedded as base64
+- Event data embedded as JSON
+- Only external dependency: Google Fonts (Auto-loaded from CDN)
+
+
+DEPLOYMENT
+==========
+1. Copy events-staffing.html to your web server
+2. Open in a modern browser (Chrome, Firefox, Safari, Edge)
+3. Works both online and offline (with localStorage)
+4. No database setup required
+5. No server configuration needed
+
+
+DATA STORAGE
+============
+- Sign-ups and assignments stored in localStorage
+- Syncs with Google Apps Script when online
+- Offline data persists until submitted
+- Admin session stored in sessionStorage
+
+
+BROWSER COMPATIBILITY
+=====================
+- Chrome 90+
+- Firefox 88+
+- Safari 14+
+- Edge 90+
+- Mobile browsers (iOS Safari, Chrome Mobile)
+
+
+FOR MORE INFORMATION
+====================
+See: README.md in this directory
+See: COMPLETION_REPORT.md in parent directory
+
+
+CONTACT
+=======
+Lauren Kingsley
+Phone: 864-404-6735
+Email: lkingsley@conversionosiq.com
+
+---
+Created: March 14, 2026
+Status: Production Ready
